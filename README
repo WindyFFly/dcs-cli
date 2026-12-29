@@ -32,6 +32,15 @@ Example
    |   }
    https://codesearch.debian.net/show?file=libschedule-cron-events-perl_1.96-2%2Flib%2FSchedule%2FCron%2FEvents.pm&line=340#L340
 
+Colors
+======
+
+Set `NO_COLOR`_ to any non-empty value to disable terminal colors while
+keeping other formatting, such as bold text. Use ``--color=always`` to
+override this setting or ``--color=never`` for plain text.
+
+.. _NO_COLOR: https://no-color.org/
+
 Prerequisites
 =============
 

@@ -84,8 +84,10 @@ def xmain():
               c, c++, objc, objc++, perl, python, go, java, ruby, shell, vala, javascript, json
     ''')
     options = ap.parse_args()
-    if (options.color == 'always') or (options.color == 'auto' and sys.stdout.isatty()):
+    if options.color == 'always':
         options.output = colors
+    elif options.color == 'auto' and sys.stdout.isatty():
+        options.output = colors.monochrome if os.environ.get('NO_COLOR') else colors
     else:
         options.output = somber
     options.delay /= 1000
